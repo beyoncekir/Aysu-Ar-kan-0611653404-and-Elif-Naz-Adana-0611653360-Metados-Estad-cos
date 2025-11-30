@@ -1,0 +1,1 @@
+# Aysu-Ar-kan-0611653404-and-Elif-Naz-Adana-0611653360-Metados-Estad-cos
